@@ -1,9 +1,9 @@
 Welcome to the FinalAssignment wiki!
 
 The documentation for this application will cover the following aspects:
-- ER diagram
-- Screen Flow
-- Class + Methods Documentation
+- [ER diagram](https://github.com/danielbertolozi/FinalAssignment/wiki/ER-Diagram)
+- [Screen Flow](https://github.com/danielbertolozi/FinalAssignment/wiki/Screen-Flow)
+- [Class + Methods Documentation](https://github.com/danielbertolozi/FinalAssignment/wiki/Class---Methods-Documentation)
 ## Basic Structure
 ```
 .
