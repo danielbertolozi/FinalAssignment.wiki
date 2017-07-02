@@ -5,7 +5,7 @@ The documentation for this application will cover the following aspects:
 - Screen Flow
 - Class + Methods Documentation
 ## Basic Structure
-
+```
 .
 ├── Controllers
 │   ├── AccountController.cs
@@ -62,3 +62,4 @@ The documentation for this application will cover the following aspects:
 │   └── _ViewStart.cshtml
 ├── appsettings.Development.json
 └── appsettings.json
+```
