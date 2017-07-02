@@ -21,6 +21,7 @@ public IActionResult Create()
 public IActionResult Create(CreateAssignmentViewModel Model)
 ```
 **Params**:
+
 `CreateAssignmentViewModel Model` The ViewModel object containing the Assignment Info.
 
 **Returns**: `IActionResult` The Action Result for this method.
@@ -30,28 +31,28 @@ public IActionResult Create(CreateAssignmentViewModel Model)
 ```csharp
 private List<Consults> _FetchEventsFromUser()
 ```
-**Returns**: List of consults related to the Current User.
+**Returns**: `List<Consults>` List of consults related to the Current User.
 
 **Desc**: Gets the Events for the current user.
 
 ```csharp
 private List<SelectListItem> _GetMedicsSelectList()
 ```
-**Returns**: List of SelectListItem containing all available Medics registered in the Database.
+**Returns**: `List<SelectListItem>` List of SelectListItem containing all available Medics registered in the Database.
 
 **Desc**: Gets the available Medics to feed the Dropdown in the Creation Screen.
 
 ```csharp
 private List<SelectListItem> _GetPatientsSelectList()
 ```
-**Returns**: List of SelectListItem containing all available Patients registered in the Database.
+**Returns**: `List<SelectListItem>` List of SelectListItem containing all available Patients registered in the Database.
 
 **Desc**: Gets the available Patients to feed the Dropdown in the Creation Screen.
 
 ```csharp
 private List<SelectListItem> _GetClassificationsSelectListItem()
 ```
-**Returns**: List of SelectListItem containing all available Consult Classifications registered in the Application.
+**Returns**: `List<SelectListItem>` List of SelectListItem containing all available Consult Classifications registered in the Application.
 
 **Desc**: Gets the available Classifications to feed the Dropdown in the Creation Screen.
 
@@ -59,9 +60,10 @@ private List<SelectListItem> _GetClassificationsSelectListItem()
 private int _AttachMedicKey(string MedicKey)
 ```
 **Params**:
+
 `string MedicKey` The key for the current Medic
 
-**Returns**: Returns the Key for the current medic.
+**Returns**: `int` Returns the Key for the current medic.
 
 **Desc**: Fetches the Current Logged Medic Key.
 
@@ -69,16 +71,17 @@ private int _AttachMedicKey(string MedicKey)
 private int _AttachPatientKey(string PatientKey)
 ```
 **Params**:
+
 `string PatientKey` The key for the current Patient
 
-**Returns**: Returns the Key for the current patient.
+**Returns**: `int` Returns the Key for the current patient.
 
 **Desc**: Fetches the Current Logged Patient Key.
 
 ```csharp
 private AgendaViewModel _LoadAgendaData()
 ```
-**Returns**: Returns an AgendaViewModel to be used with the view.
+**Returns**: `AgendaViewModel` Returns an AgendaViewModel to be used with the view.
 
 **Desc**: Gets a ViewModel loaded with Consults from the current user.
 
