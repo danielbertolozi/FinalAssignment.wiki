@@ -13,6 +13,7 @@ public IActionResult Login()
 public async Task<IActionResult> Login(LoginViewModel Model)
 ```
 **Params**:
+
 `LoginViewModel Model` LoginViewModel instance loaded with information for Login.
 
 **Returns**: `IActionResult` The Action Result for this method (Async).
@@ -30,6 +31,7 @@ public IActionResult Create()
 public async Task<IActionResult> Create(CreateViewModel Model)
 ```
 **Params**:
+
 `CreateViewModel Model` CreateViewModel instance loaded with information for Account Creation.
 
 **Returns**: `IActionResult` The Action Result for this method (Async).
@@ -59,7 +61,9 @@ private Object _MapViewModel(LoginViewModel Model)
 private Object _VerifyLogon(DatabaseContext Database, LoginViewModel Model)
 ```
 **Params**:
+
 `DatabaseContext Database` An instance of DatabaseContext
+
 `LoginViewModel Model` The Model loaded with Login Information
 
 **Returns**: `Object` Object containing an Entity that matches the Logon Information
@@ -70,7 +74,9 @@ private Object _VerifyLogon(DatabaseContext Database, LoginViewModel Model)
 private ClaimsPrincipal _GetClaimsPrincipal(char AccountType, string Email)
 ```
 **Params**:
+
 `char AccountType` Char indicating the AccountType
+
 `string Email` String containing the User's Email
 
 **Returns**: `ClaimsPrincipal` ClaimsPrincipal Object containing roles and Identities
