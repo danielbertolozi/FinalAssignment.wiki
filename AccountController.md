@@ -46,7 +46,7 @@ public async Task<IActionResult> Logout()
 **Desc**: Executes Logoff.
 
 ```csharp
-private Object _MapViewModel(CreateViewModel Model)
+private Object _MapViewModel(CreateViewModel Model);
 private Object _MapViewModel(LoginViewModel Model)
 ```
 **Params**:
