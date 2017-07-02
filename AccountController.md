@@ -1,3 +1,5 @@
+Namespace: `FinalAssignment.Controllers`
+
 The `AccountController` is used for every operation related to Account Login and Creation.
 
 It contains the following methods:
