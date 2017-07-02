@@ -1,4 +1,4 @@
-FinalAssignment.Controllers
+Namespace: `FinalAssignment.Controllers`
 
 The `AgendaController` is used for every operation related to the Agenda screen
 
