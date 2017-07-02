@@ -5,6 +5,7 @@ The documentation for this application will cover the following aspects:
 - [Screen Flow](https://github.com/danielbertolozi/FinalAssignment/wiki/Screen-Flow)
 - [Class + Methods Documentation](https://github.com/danielbertolozi/FinalAssignment/wiki/Class---Methods-Documentation)
 ## Basic Structure
+- [Functional Knowledge](https://github.com/danielbertolozi/FinalAssignment/wiki/Functinal-Knowledge)
 ```
 .
 ├── Controllers
