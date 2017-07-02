@@ -28,7 +28,7 @@ public IActionResult Create(CreateAssignmentViewModel Model)
 
 **Returns**: `IActionResult` The Action Result for this method.
 
-**Desc**: Creates a new Assignment for the current user and the specified Patient/Medic.
+**Desc**: Creates a new Assignment for the current user and the specified Patient/Medic. Attaches manually the correspondent Key/ID to the entities and pass validations before doing anything.
 
 ```csharp
 private List<Consults> _FetchEventsFromUser()
