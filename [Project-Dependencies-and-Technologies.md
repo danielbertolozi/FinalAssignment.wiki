@@ -4,3 +4,5 @@ The project is using some third party modules to make development faster and cle
 
 `FluentValidation`: Used to create custom validations on Entity Framework/FluentAPI entities.
 
+
+As Database, **SQLite** has been chosen due to the ease of use and cross-platform.
